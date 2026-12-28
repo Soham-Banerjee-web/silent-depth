@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#021220"><title>Silent Depth • Trident Command</title>
+<link rel="preload" href="ocean.png" as="image"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="art"></div><div id="shade"></div>
+<canvas id="world" hidden></canvas><canvas id="hud"></canvas>
+<header id="top">
+<button title="Main menu" aria-label="Main menu" id="brand" data-go="home"><svg viewBox="0 0 62 46" fill="currentColor"><path d="M31 0 38 15 33 12V31L46 22 46 15 40 17 56 5 54 24 31 42 8 24 6 5 22 17 16 15 16 22 29 31V12L24 15Z"/><path d="m0 25 21 14L6 33zm62 0L41 39l15-6z"/></svg><b>TRIDENT</b><span>COMMAND</span></button>
+<div class="spacer"></div><div id="cash"><i data-i="coin"></i><b id="balance"></b><small>CR</small></div>
+<button class="icon" id="sound" data-go="audio" aria-label="Toggle audio" title="Toggle audio"></button>
+<button class="icon" data-go="settings" title="Settings" aria-label="Settings"><i data-i="settings"></i></button>
+<button id="expand" class="icon" data-go="full" title="Full screen" aria-label="Full screen"><i data-i="full"></i></button></header>
+<main id="home"><h1>SILENT<span>DEPTH</span></h1>
+<nav>
+<button class="action primary" data-go="campaign"><i data-i="play"></i><span id="start">Start campaign</span><em></em></button>
+<button class="action" data-go="globe"><i data-i="globe"></i>Mission globe</button>
+<button class="action" data-go="upgrades"><i data-i="upgrade"></i>Submarine upgrades</button>
+</nav></main>
+<div id="callout"><svg viewBox="0 0 220 80"><path d="M8 8 68 68 H218" stroke="currentColor" fill="none"/><circle cx="8" cy="8" r="7" stroke="currentColor" fill="none"/><circle cx="8" cy="8" r="3" fill="currentColor"/></svg><strong>MANTA <span>/</span> S-01</strong></div>
+<footer id="base"><span id="wave"></span><span id="loc">NORTH ATLANTIC</span><span class="sep"></span><span id="coords">38°43′ N  &nbsp; 28°03′ W</span><div class="spacer"></div><button data-go="guide"><i data-i="pad"></i>How to play</button></footer>
+<section id="overlay" hidden></section>
+<section id="flight" hidden>
+<button data-go="pause" aria-label="Pause" class="icon"><i data-i="pause"></i></button>
+<div id="stick"><div></div></div><div id="depth"><button data-key="r">＋ Rise</button><button data-key="f">− Dive</button></div>
+<div id="tools"><button data-go="silent" id="silent"><i data-i="quiet"></i>Silent<kbd>X</kbd></button><button data-go="ping" id="ping"><i data-i="ping"></i>Scan<kbd>E</kbd></button><button data-go="fire" id="fire"><i data-i="fire"></i>Fire<kbd>Space</kbd></button></div>
+</section>
+<div id="toast" role="status"></div>
+<script src="land.js"></script><script src="simulation.js"></script><script src="menu.js"></script><script src="game.js"></script>
+</body></html>
